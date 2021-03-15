@@ -1,6 +1,6 @@
 # Tag List
  
-Current as of 9.0.5.0 beta 6
+Current as of 9.0.5.0 beta 6 (2021-03-15).
  
 ## Basic
  
@@ -479,27 +479,41 @@ oUF is the unit frame structure upon which RPTAGS is built. It provides tags mos
 | `[difficulty]` | Relative Difficulty |
 | `[resting]` | Resting Indicator, self only |
 | `[classification]` | Unit Classification |
-# All Tags (418)
+# All Tags (636)
  
 
  - `[br]`
+ - `[newline]`
+ - `[nl]`
  - `[nocolor]`
  - `[p]`
  - `[rp:A]`
- - `[rp:O]`
- - `[rp:P]`
- - `[rp:R]`
- - `[rp:S]`
  - `[rp:a]`
  - `[rp:actor-label]`
  - `[rp:actor]`
  - `[rp:actress-label]`
  - `[rp:actress]`
+ - `[rp:addon-full-label]`
+ - `[rp:addon-full]`
+ - `[rp:addon-label]`
+ - `[rp:addon-short]`
+ - `[rp:addon-version-label]`
+ - `[rp:addon-version]`
+ - `[rp:addon]`
  - `[rp:age-label]`
  - `[rp:age]`
  - `[rp:agecolor]`
+ - `[rp:align-label]`
+ - `[rp:align]`
  - `[rp:alignment-label]`
  - `[rp:alignment]`
+ - `[rp:battle-icon]`
+ - `[rp:battle-label]`
+ - `[rp:battle-long-label]`
+ - `[rp:battle-long]`
+ - `[rp:battle]`
+ - `[rp:bday-label]`
+ - `[rp:bday]`
  - `[rp:birthday-label]`
  - `[rp:birthday]`
  - `[rp:birthplace-label]`
@@ -510,6 +524,10 @@ oUF is the unit frame structure upon which RPTAGS is built. It provides tags mos
  - `[rp:bodyclaim]`
  - `[rp:bodyshape-label]`
  - `[rp:bodyshape]`
+ - `[rp:born-label]`
+ - `[rp:born]`
+ - `[rp:catchphrase-label]`
+ - `[rp:catchphrase]`
  - `[rp:class-label]`
  - `[rp:class]`
  - `[rp:classcolor]`
@@ -517,8 +535,12 @@ oUF is the unit frame structure upon which RPTAGS is built. It provides tags mos
  - `[rp:client-full]`
  - `[rp:client-label]`
  - `[rp:client-mrp]`
+ - `[rp:client-myroleplay]`
  - `[rp:client-short]`
+ - `[rp:client-totalrp3]`
+ - `[rp:client-totalrp]`
  - `[rp:client-trp-extended]`
+ - `[rp:client-trp3]`
  - `[rp:client-trp]`
  - `[rp:client-version-label]`
  - `[rp:client-version]`
@@ -531,6 +553,11 @@ oUF is the unit frame structure upon which RPTAGS is built. It provides tags mos
  - `[rp:curr]`
  - `[rp:currently-label]`
  - `[rp:currently]`
+ - `[rp:death-icon]`
+ - `[rp:death-label]`
+ - `[rp:death-long-label]`
+ - `[rp:death-long]`
+ - `[rp:death]`
  - `[rp:emoted-label]`
  - `[rp:emoted]`
  - `[rp:experience-label]`
@@ -539,10 +566,14 @@ oUF is the unit frame structure upon which RPTAGS is built. It provides tags mos
  - `[rp:eyecolor]`
  - `[rp:eyes-label]`
  - `[rp:eyes]`
+ - `[rp:face-label]`
+ - `[rp:face]`
  - `[rp:faceclaim-label]`
  - `[rp:faceclaim]`
  - `[rp:faith-label]`
  - `[rp:faith]`
+ - `[rp:fam-label]`
+ - `[rp:fam]`
  - `[rp:family-label]`
  - `[rp:family]`
  - `[rp:firstname-label]`
@@ -590,10 +621,23 @@ oUF is the unit frame structure upon which RPTAGS is built. It provides tags mos
  - `[rp:glance-icons]`
  - `[rp:glance-label]`
  - `[rp:glance]`
+ - `[rp:glanceicons]`
  - `[rp:gm]`
+ - `[rp:guild-ic-label]`
+ - `[rp:guild-ic-long-label]`
+ - `[rp:guild-ic-long]`
+ - `[rp:guild-ic]`
  - `[rp:guild-label]`
+ - `[rp:guild-membership-label]`
+ - `[rp:guild-membership-long-label]`
+ - `[rp:guild-membership-long]`
+ - `[rp:guild-membership]`
  - `[rp:guild-name-label]`
  - `[rp:guild-name]`
+ - `[rp:guild-ooc-label]`
+ - `[rp:guild-ooc-long-label]`
+ - `[rp:guild-ooc-long]`
+ - `[rp:guild-ooc]`
  - `[rp:guild-rank-label]`
  - `[rp:guild-rank]`
  - `[rp:guild-status]`
@@ -619,10 +663,59 @@ oUF is the unit frame structure upon which RPTAGS is built. It provides tags mos
  - `[rp:honorific]`
  - `[rp:house-label]`
  - `[rp:house]`
+ - `[rp:ic-frequency-label]`
+ - `[rp:ic-frequency]`
  - `[rp:ic]`
+ - `[rp:icicon]`
+ - `[rp:icon-battle]`
+ - `[rp:icon-death]`
+ - `[rp:icon-gender]`
+ - `[rp:icon-glance-1]`
+ - `[rp:icon-glance-2]`
+ - `[rp:icon-glance-3]`
+ - `[rp:icon-glance-4]`
+ - `[rp:icon-glance-5]`
+ - `[rp:icon-glance]`
+ - `[rp:icon-guild-ic]`
+ - `[rp:icon-guild-ooc]`
+ - `[rp:icon-ic]`
+ - `[rp:icon-injury]`
+ - `[rp:icon-name]`
+ - `[rp:icon-note-1]`
+ - `[rp:icon-note-2]`
+ - `[rp:icon-note-3]`
+ - `[rp:icon-npc]`
+ - `[rp:icon-ooc]`
+ - `[rp:icon-pvp-square]`
+ - `[rp:icon-pvp]`
+ - `[rp:icon-race]`
+ - `[rp:icon-relation]`
+ - `[rp:icon-romance]`
+ - `[rp:icon-rookie]`
+ - `[rp:icon-sex]`
+ - `[rp:icon-sizebuff]`
+ - `[rp:icon-species]`
+ - `[rp:icon-status]`
+ - `[rp:icon-style-battle]`
+ - `[rp:icon-style-death]`
+ - `[rp:icon-style-guild]`
+ - `[rp:icon-style-ic]`
+ - `[rp:icon-style-injury]`
+ - `[rp:icon-style-romance]`
+ - `[rp:icon-style]`
+ - `[rp:icon-styles]`
+ - `[rp:icon-volunteer]`
+ - `[rp:icon-xp]`
  - `[rp:icon]`
+ - `[rp:in-character]`
+ - `[rp:incharacter]`
  - `[rp:info-label]`
  - `[rp:info]`
+ - `[rp:injury-icon]`
+ - `[rp:injury-label]`
+ - `[rp:injury-long-label]`
+ - `[rp:injury-long]`
+ - `[rp:injury]`
  - `[rp:lastname-label]`
  - `[rp:lastname]`
  - `[rp:lfc]`
@@ -683,6 +776,8 @@ oUF is the unit frame structure upon which RPTAGS is built. It provides tags mos
  - `[rp:listener-you]`
  - `[rp:listener]`
  - `[rp:listenercolor]`
+ - `[rp:longtitle-label]`
+ - `[rp:longtitle]`
  - `[rp:markings-label]`
  - `[rp:markings]`
  - `[rp:me-label]`
@@ -691,6 +786,10 @@ oUF is the unit frame structure upon which RPTAGS is built. It provides tags mos
  - `[rp:motto-label]`
  - `[rp:motto]`
  - `[rp:mrp]`
+ - `[rp:my-realm-label]`
+ - `[rp:my-realm]`
+ - `[rp:my-server-label]`
+ - `[rp:my-server]`
  - `[rp:mycolor]`
  - `[rp:myroleplay]`
  - `[rp:name-first-label]`
@@ -704,6 +803,8 @@ oUF is the unit frame structure upon which RPTAGS is built. It provides tags mos
  - `[rp:name-last]`
  - `[rp:name]`
  - `[rp:namecolor]`
+ - `[rp:nameicon]`
+ - `[rp:new]`
  - `[rp:nick-label]`
  - `[rp:nick-quoted-label]`
  - `[rp:nick-quoted]`
@@ -712,6 +813,15 @@ oUF is the unit frame structure upon which RPTAGS is built. It provides tags mos
  - `[rp:nickname-quoted-label]`
  - `[rp:nickname-quoted]`
  - `[rp:nickname]`
+ - `[rp:noble-house-label]`
+ - `[rp:noble-house]`
+ - `[rp:noblehouse-label]`
+ - `[rp:noblehouse]`
+ - `[rp:nonplayer-character]`
+ - `[rp:not-my-realm-label]`
+ - `[rp:not-my-realm]`
+ - `[rp:not-my-server-label]`
+ - `[rp:not-my-server]`
  - `[rp:note-1-icon]`
  - `[rp:note-1-label]`
  - `[rp:note-1]`
@@ -721,13 +831,25 @@ oUF is the unit frame structure upon which RPTAGS is built. It provides tags mos
  - `[rp:note-3-icon]`
  - `[rp:note-3-label]`
  - `[rp:note-3]`
+ - `[rp:note1-label]`
+ - `[rp:note1]`
+ - `[rp:note2-label]`
+ - `[rp:note2]`
+ - `[rp:note3-label]`
+ - `[rp:note3]`
  - `[rp:npc]`
+ - `[rp:npcicon]`
+ - `[rp:O]`
  - `[rp:o]`
  - `[rp:ooc]`
+ - `[rp:oocicon]`
  - `[rp:oocinfo-label]`
  - `[rp:oocinfo]`
  - `[rp:open]`
+ - `[rp:out-of-character]`
+ - `[rp:outofcharacter]`
  - `[rp:p]`
+ - `[rp:P]`
  - `[rp:partycolor]`
  - `[rp:physiognomy-label]`
  - `[rp:physiognomy]`
@@ -736,50 +858,129 @@ oUF is the unit frame structure upon which RPTAGS is built. It provides tags mos
  - `[rp:profilesize-label]`
  - `[rp:profilesize]`
  - `[rp:profilesizecolor]`
+ - `[rp:profsize-label]`
+ - `[rp:profsize]`
  - `[rp:pronouns-label]`
  - `[rp:pronouns]`
  - `[rp:pvpicon-square]`
  - `[rp:pvpicon]`
  - `[rp:r]`
+ - `[rp:R]`
  - `[rp:race-label]`
  - `[rp:race]`
  - `[rp:raceicon]`
  - `[rp:raidcolor]`
+ - `[rp:realm-abbr-label]`
+ - `[rp:realm-abbr]`
+ - `[rp:realm-asterisk]`
+ - `[rp:realm-dash]`
+ - `[rp:realm-hyphen]`
+ - `[rp:realm-kind-label]`
+ - `[rp:realm-kind-short-label]`
+ - `[rp:realm-kind-short]`
+ - `[rp:realm-kind]`
+ - `[rp:realm-label]`
+ - `[rp:realm-lang-code-label]`
+ - `[rp:realm-lang-code]`
+ - `[rp:realm-lang-label]`
+ - `[rp:realm-lang-short-label]`
+ - `[rp:realm-lang-short]`
+ - `[rp:realm-lang]`
+ - `[rp:realm-language-code-label]`
+ - `[rp:realm-language-code]`
+ - `[rp:realm-language-label]`
+ - `[rp:realm-language-short-label]`
+ - `[rp:realm-language-short]`
+ - `[rp:realm-language]`
+ - `[rp:realm-mine-label]`
+ - `[rp:realm-mine]`
+ - `[rp:realm-notmine-label]`
+ - `[rp:realm-notmine]`
+ - `[rp:realm-pvp-label]`
+ - `[rp:realm-pvp-short-label]`
+ - `[rp:realm-pvp-short]`
+ - `[rp:realm-pvp]`
+ - `[rp:realm-region-label]`
+ - `[rp:realm-region]`
+ - `[rp:realm-rp-label]`
+ - `[rp:realm-rp-short-label]`
+ - `[rp:realm-rp-short]`
+ - `[rp:realm-rp]`
+ - `[rp:realm-star]`
+ - `[rp:realm-subregion-label]`
+ - `[rp:realm-subregion]`
+ - `[rp:realm-type-label]`
+ - `[rp:realm-type-short-label]`
+ - `[rp:realm-type-short]`
+ - `[rp:realm-type]`
+ - `[rp:realm]`
  - `[rp:relation-label]`
  - `[rp:relation-who-label]`
  - `[rp:relation-who]`
  - `[rp:relation]`
  - `[rp:relationcolor]`
  - `[rp:relationicon]`
+ - `[rp:relationship-status-label]`
+ - `[rp:relationship-status]`
+ - `[rp:relationshipstatus-label]`
+ - `[rp:relationshipstatus]`
  - `[rp:religion-label]`
  - `[rp:religion]`
  - `[rp:residence-label]`
  - `[rp:residence]`
+ - `[rp:romance-icon]`
+ - `[rp:romance-label]`
+ - `[rp:romance-long-label]`
+ - `[rp:romance-long]`
+ - `[rp:romance]`
  - `[rp:rookie-icon]`
  - `[rp:rookie]`
  - `[rp:rstatus-label]`
  - `[rp:rstatus]`
+ - `[rp:S]`
  - `[rp:s]`
  - `[rp:said-label]`
  - `[rp:said]`
+ - `[rp:saying-label]`
+ - `[rp:saying]`
  - `[rp:server-abbr-label]`
  - `[rp:server-abbr]`
  - `[rp:server-asterisk]`
  - `[rp:server-dash]`
  - `[rp:server-hyphen]`
+ - `[rp:server-kind-label]`
+ - `[rp:server-kind-short-label]`
+ - `[rp:server-kind-short]`
+ - `[rp:server-kind]`
  - `[rp:server-label]`
+ - `[rp:server-lang-code-label]`
+ - `[rp:server-lang-code]`
  - `[rp:server-lang-label]`
  - `[rp:server-lang-short-label]`
  - `[rp:server-lang-short]`
  - `[rp:server-lang]`
+ - `[rp:server-language-code-label]`
+ - `[rp:server-language-code]`
+ - `[rp:server-language-label]`
+ - `[rp:server-language-short-label]`
+ - `[rp:server-language-short]`
+ - `[rp:server-language]`
  - `[rp:server-mine-label]`
  - `[rp:server-mine]`
  - `[rp:server-name-label]`
  - `[rp:server-name]`
  - `[rp:server-notmine-label]`
  - `[rp:server-notmine]`
+ - `[rp:server-pvp-label]`
+ - `[rp:server-pvp-short-label]`
+ - `[rp:server-pvp-short]`
+ - `[rp:server-pvp]`
  - `[rp:server-region-label]`
  - `[rp:server-region]`
+ - `[rp:server-rp-label]`
+ - `[rp:server-rp-short-label]`
+ - `[rp:server-rp-short]`
+ - `[rp:server-rp]`
  - `[rp:server-star]`
  - `[rp:server-subregion-label]`
  - `[rp:server-subregion]`
@@ -792,16 +993,29 @@ oUF is the unit frame structure upon which RPTAGS is built. It provides tags mos
  - `[rp:sex]`
  - `[rp:sexcolor]`
  - `[rp:sexicon]`
+ - `[rp:sexual-orientation-label]`
+ - `[rp:sexual-orientation]`
  - `[rp:sexuality-label]`
  - `[rp:sexuality]`
+ - `[rp:shape-label]`
+ - `[rp:shape]`
+ - `[rp:shorttitle-label]`
+ - `[rp:shorttitle]`
  - `[rp:sizebuff-label]`
  - `[rp:sizebuff]`
  - `[rp:sizebufficon]`
+ - `[rp:slogan-label]`
+ - `[rp:slogan]`
+ - `[rp:species-label]`
+ - `[rp:species]`
+ - `[rp:speciesicon]`
  - `[rp:status-label]`
  - `[rp:status]`
  - `[rp:statuscolor]`
  - `[rp:statusicon]`
  - `[rp:storyteller]`
+ - `[rp:style-all-icon]`
+ - `[rp:style-all-icons]`
  - `[rp:style-ask-label]`
  - `[rp:style-ask]`
  - `[rp:style-battle-icon]`
@@ -832,6 +1046,8 @@ oUF is the unit frame structure upon which RPTAGS is built. It provides tags mos
  - `[rp:style-injury]`
  - `[rp:style-no-label]`
  - `[rp:style-no]`
+ - `[rp:style-ooc-label]`
+ - `[rp:style-ooc]`
  - `[rp:style-romance-icon]`
  - `[rp:style-romance-label]`
  - `[rp:style-romance-long-label]`
@@ -880,8 +1096,10 @@ oUF is the unit frame structure upon which RPTAGS is built. It provides tags mos
  - `[rp:tribe-label]`
  - `[rp:tribe]`
  - `[rp:trp-extended]`
+ - `[rp:trp3-extended]`
  - `[rp:trp3]`
  - `[rp:trp]`
+ - `[rp:trpe]`
  - `[rp:voiceclaim-label]`
  - `[rp:voiceclaim]`
  - `[rp:volunteer-icon]`
